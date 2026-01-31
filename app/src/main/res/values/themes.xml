@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.GalaxyShooter" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:windowContentOverlay">@null</item>
+        <item name="android:windowBackground">@color/space_bg</item>
+        <item name="android:navigationBarColor">@color/space_bg</item>
+        <item name="android:statusBarColor">@color/space_bg</item>
+    </style>
+</resources>
